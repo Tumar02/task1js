@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторная №3</title>
+</head>
+<body>
+  <script>
+    // Изменяем фон
+    document.body.style.backgroundColor = "#333";
+    document.body.style.color = "#fff"; // чтобы текст был виден на темном фоне
+
+    // Запрашиваем имя
+    let username = prompt("Введите ваше имя:");
+
+    // Создаём элемент h1
+    let h1 = document.createElement("h1");
+    h1.textContent = "Привет, " + username + "!";
+    document.body.appendChild(h1);
+  </script>
+</body>
+</html>
